@@ -6,14 +6,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Chambre Sous le Tilleul | La Villa du Pré du Cerf, Spa</title>
-  <meta name="description" content="Chambre Sous le Tilleul à La Villa du Pré du Cerf, Spa, à côté des Thermes. 160 € la nuit, petit-déjeuner compris.">
+  <meta name="description" content="Chambre Sous le Tilleul à La Villa du Pré du Cerf, Spa, à côté des Thermes. 160 € la nuit, petit-déjeuner en option.">
   <link rel="canonical" href="https://lavilladupreducerf.be/sous-le-tilleul.html">
   <link rel="alternate" type="text/plain" href="https://lavilladupreducerf.be/llms.txt" title="llms.txt">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_BE">
   <meta property="og:site_name" content="La Villa du Pré du Cerf">
   <meta property="og:title" content="Chambre Sous le Tilleul | La Villa du Pré du Cerf, Spa">
-  <meta property="og:description" content="Chambre Sous le Tilleul à Spa. 160 € la nuit, petit-déjeuner compris.">
+  <meta property="og:description" content="Chambre Sous le Tilleul à Spa. 160 € la nuit, petit-déjeuner en option.">
   <meta property="og:url" content="https://lavilladupreducerf.be/sous-le-tilleul.html">
   <meta property="og:image" content="https://lavilladupreducerf.be/assets/img/Chambre/sous_le_tilleul/chambre-fenetre.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -24,9 +24,9 @@
         {
           "@type": "HotelRoom",
           "name": "Sous le Tilleul",
-          "description": "Chambre à La Villa du Pré du Cerf, à Spa. 160 € la nuit, petit-déjeuner compris, hors événements spéciaux.",
+          "description": "Chambre à La Villa du Pré du Cerf, à Spa. 160 € la nuit, petit-déjeuner en option, hors événements spéciaux.",
           "offers": [
-            { "@type": "Offer", "price": "160", "priceCurrency": "EUR", "description": "La nuit, petit-déjeuner compris, hors événements spéciaux" }
+            { "@type": "Offer", "price": "160", "priceCurrency": "EUR", "description": "La nuit, petit-déjeuner en option, hors événements spéciaux" }
           ],
           "url": "https://lavilladupreducerf.be/sous-le-tilleul.html",
           "image": "https://lavilladupreducerf.be/assets/img/Chambre/sous_le_tilleul/chambre-fenetre.jpg",
@@ -89,7 +89,7 @@
   </section>
   <main class="section">
     <div class="wrap">
-      <p class="room-lead reveal" data-i18n="room_tilleul">La chambre Sous le Tilleul est à La Villa du Pré du Cerf, maison d'hôtes au 3 Chemin de Frahinfaz à Spa. Le prix affiché est de 160 € la nuit, petit-déjeuner compris, hors événements spéciaux.</p>
+      <p class="room-lead reveal" data-i18n="room_tilleul">La chambre Sous le Tilleul est à La Villa du Pré du Cerf, maison d'hôtes au 3 Chemin de Frahinfaz à Spa. Le prix affiché est de 160 € la nuit, petit-déjeuner en option, hors événements spéciaux.</p>
       <p class="kicker reveal" data-i18n="pictures">Quelques images</p>
       <div class="slider room-gallery reveal" data-slider>
         <div class="slider-viewport"><div class="slider-track">
@@ -106,6 +106,7 @@
           <p class="kicker" data-i18n="book_kicker">Réservation</p>
           <h2 class="headline" data-i18n="book">Réserver une chambre</h2>
           <p data-i18n="book_room_lead">Vous réservez cette chambre. Choisissez vos dates : un acompte de 10 % confirme.</p>
+          <p data-i18n="breakfast">Petit-déjeuner en option</p>
           <p data-i18n="pass_note">Pass Thermes de 3 h : 35 € par personne, à cocher dans la réservation.</p>
           <p class="book-phone"><a href="tel:+32479997321">+32 479 99 73 21</a></p>
         </div>
@@ -132,7 +133,9 @@
   <script src="https://media.xmlcal.com/widget/1.01/js/bookWidget.min.js"></script>
   <script>
   jQuery(function () {
-    jQuery("#bookWidget-183059-368230-758048-1794945031").bookWidget({
+    var lang = "fr";
+    try { lang = localStorage.getItem("lvdpdc-lang") === "en" ? "en" : "fr"; } catch (e) {}
+    var options = {
       roomid: 758048,
       availableColor: "#0c0b09",
       availableBackgroundColor: "#cda45e",
@@ -141,7 +144,7 @@
       boxShadow: false,
       buttonBackgroundColor: "#cda45e",
       buttonColor: "#0c0b09",
-      buttonTitle: "Réserver",
+      buttonTitle: lang === "en" ? "Book" : "Réserver",
       color: "#ffffff",
       dateFormat: "dd.mm.yy",
       dateSelection: 1,
@@ -162,12 +165,16 @@
       unavailableColor: "#6a6966",
       unavailableBackgroundColor: "#1a1814",
       weekFirstDay: 1,
-      widgetLang: "fr",
+      widgetLang: lang,
       widgetType: "BookingBox",
       width: "800px"
-    });
+    };
+    var box = jQuery("#bookWidget-183059-368230-758048-1794945031");
+    window.villaBookWidgets = window.villaBookWidgets || [];
+    window.villaBookWidgets.push({ box: box, options: options });
+    box.bookWidget(options);
   });
   </script>
-  <script src="assets/js/villa.js?v=20261208d"></script>
+  <script src="assets/js/villa.js?v=20261208g"></script>
 </body>
 </html>

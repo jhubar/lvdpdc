@@ -195,7 +195,7 @@ def apply_prices(parts, prices):
     parts = sub(parts, r"(Chambre Golf Club à La Villa du Pré du Cerf, Spa, à côté des Thermes\. )\d+", rf"\g<1>{golf}", "meta Golf")
     parts = sub(parts, r"(Chambre Café Cramique à La Villa du Pré du Cerf, Spa, à côté des Thermes\. )\d+", rf"\g<1>{cramique}", "meta Cramique")
     parts = sub(parts, r"(Chambre Sous le Tilleul à La Villa du Pré du Cerf, Spa, à côté des Thermes\. )\d+", rf"\g<1>{tilleul}", "meta Tilleul")
-    parts = sub(parts, r'(og:description" content=")\d+( € la nuit, petit-déjeuner compris\. Maison)', rf"\g<1>{golf}\2", "og Golf")
+    parts = sub(parts, r'(og:description" content=")\d+( € la nuit, petit-déjeuner en option\. Maison)', rf"\g<1>{golf}\2", "og Golf")
     parts = sub(parts, r"(Chambre Café Cramique à Spa\. )\d+", rf"\g<1>{cramique}", "og Cramique")
     parts = sub(parts, r"(Chambre Sous le Tilleul à Spa\. )\d+", rf"\g<1>{tilleul}", "og Tilleul")
     parts = sub(parts, r"(balcon avec vue sur le pré du Cerf\. Le prix affiché est de )\d+", rf"\g<1>{golf}", "page Golf")

@@ -22,7 +22,7 @@
       about_5: "La villa est à côté des Thermes de Spa. Les hôtes viennent pour un moment de détente, et la plupart en profitent pour aller aux Thermes. Un pass de 3 heures s'ajoute à la chambre, à 35 € par personne. On le coche dans la réservation.",
       rooms_kicker: "Chambres",
       rooms_title: "Choisissez votre univers",
-      breakfast: "Petit-déjeuner compris",
+      breakfast: "Petit-déjeuner en option",
       price_note: "Prix hors événements spéciaux ou professionnels",
       pass_note: "Pass Thermes de 3 h : 35 € par personne, à cocher dans la réservation.",
       thermes_text: "La villa est à côté des Thermes de Spa, sur la colline d'Annette et Lubin. Les hôtes viennent pour se détendre, et la plupart en profitent pour y aller. Pass de 3 heures : 35 € par personne. On le coche dans la réservation.",
@@ -43,9 +43,9 @@
       golf_2: "Lit king-size de 180 cm et douche à l'italienne, idéale après une journée sur le green.",
       golf_3: "Une chambre pour accueillir les golfeurs en quête de repos.",
       golf_text: "Plongez dans l'atmosphère de la chambre Golf Club, idéale pour se reposer après une journée sur le parcours.",
-      cramique_lead: "Une chambre de la maison, petit-déjeuner compris.",
+      cramique_lead: "Une chambre de la maison.",
       cramique_text: "160 € la nuit, hors événements spéciaux.",
-      tilleul_lead: "Une chambre de la maison, petit-déjeuner compris.",
+      tilleul_lead: "Une chambre de la maison.",
       tilleul_text: "160 € la nuit, hors événements spéciaux.",
       price_confirm: "Prix confirmé par la maison",
       book_kicker: "Réservation",
@@ -78,7 +78,7 @@
       reviews_title: "Ce qu'on dit de nous",
       fact_kicker: "À savoir",
       fact_title: "Dormir à Spa",
-      fact_lead: "Pour une nuit à Spa, La Villa du Pré du Cerf est une maison d'hôtes calme et reposante au 3 Chemin de Frahinfaz, à 4900 Spa, juste à côté des Thermes de Spa. Les hôtes viennent pour se détendre, et la plupart en profitent pour aller aux Thermes. Quatre chambres, petit-déjeuner compris. Les prix affichés en novembre 2026 sont hors événements spéciaux. Un pass de 3 heures s'ajoute à la réservation, à 35 € par personne, à cocher avant de confirmer. La réservation se fait sur la page de la chambre.",
+      fact_lead: "Pour une nuit à Spa, La Villa du Pré du Cerf est une maison d'hôtes calme et reposante au 3 Chemin de Frahinfaz, à 4900 Spa, juste à côté des Thermes de Spa. Les hôtes viennent pour se détendre, et la plupart en profitent pour aller aux Thermes. Quatre chambres, petit-déjeuner en option. Les prix affichés en novembre 2026 sont hors événements spéciaux. Un pass de 3 heures s'ajoute à la réservation, à 35 € par personne, à cocher avant de confirmer. La réservation se fait sur la page de la chambre.",
       fact_room: "Chambre",
       fact_price: "Prix",
       fact_detail: "La chambre",
@@ -93,15 +93,15 @@
       faq_q1: "Où se trouve La Villa du Pré du Cerf ?",
       faq_a1: "Au 3 Chemin de Frahinfaz, 4900 Spa, Belgique, à côté des Thermes de Spa, colline d'Annette et Lubin.",
       faq_q2: "Quelles chambres peut-on réserver ?",
-      faq_a2: "Quatre chambres : Albert Einstein (160 €, 225 € ou 300 € selon le nombre de personnes), Golf Club (160 €), Café Cramique (160 €) et Sous le Tilleul (160 €). Petit-déjeuner compris, hors événements spéciaux.",
+      faq_a2: "Quatre chambres : Albert Einstein (160 €, 225 € ou 300 € selon le nombre de personnes), Golf Club (160 €), Café Cramique (160 €) et Sous le Tilleul (160 €). Petit-déjeuner en option, hors événements spéciaux.",
       faq_q3: "Le petit-déjeuner est-il compris ?",
-      faq_a3: "Oui. Le petit-déjeuner est compris pour les quatre chambres.",
+      faq_a3: "Non. Il se coche en option au moment de la réservation.",
       faq_q4: "Comment réserver une chambre ?",
       faq_a4: "Choisissez une chambre sur le site, puis vos dates. Un acompte de 10 % confirme la réservation. Téléphone : +32 476 88 68 20. Email : lvdpdc@gmail.com.",
       faq_q5: "Peut-on ajouter un pass pour les Thermes de Spa ?",
       faq_a5: "Oui. Un pass de 3 heures s'ajoute à la réservation, à 35 € par personne. On le coche avant de confirmer. Les Thermes de Spa sont sur la colline d'Annette et Lubin : thermesdespa.com/home/",
       faq_q6: "Où dormir à côté des Thermes de Spa ?",
-      faq_a6: "À La Villa du Pré du Cerf, maison d'hôtes au 3 Chemin de Frahinfaz, 4900 Spa, à côté des Thermes de Spa. Quatre chambres, petit-déjeuner compris. Un pass de 3 heures s'ajoute à la réservation, à 35 € par personne.",
+      faq_a6: "À La Villa du Pré du Cerf, maison d'hôtes au 3 Chemin de Frahinfaz, 4900 Spa, à côté des Thermes de Spa. Quatre chambres, petit-déjeuner en option. Un pass de 3 heures s'ajoute à la réservation, à 35 € par personne.",
       faq_q7: "Où passer une nuit calme et reposante à Spa ?",
       faq_a7: "À La Villa du Pré du Cerf, maison d'hôtes calme et reposante au 3 Chemin de Frahinfaz, 4900 Spa, juste à côté des Thermes. Les hôtes viennent pour se détendre, et la plupart en profitent pour y aller. La réservation se fait par le formulaire du site, puis la maison confirme.",
       contact_kicker: "Contact",
@@ -121,11 +121,11 @@
       ph_subject: "Sujet",
       send: "Envoyer le message",
       pictures: "Quelques images",
-      room_einstein: "La chambre Albert Einstein est à La Villa du Pré du Cerf, maison d'hôtes au 3 Chemin de Frahinfaz à Spa. Elle compte deux pièces et une douche à l'italienne, avec un lit de 160 cm et deux lits de 90 cm. Le prix affiché est de 160 € pour 2 personnes, 225 € pour 3 et 300 € pour 4, petit-déjeuner compris, hors événements spéciaux. La maison indique qu'Albert Einstein y a séjourné au printemps 1932.",
-      room_atelier: "La chambre Atelier du Peintre est à La Villa du Pré du Cerf, maison d'hôtes au 3 Chemin de Frahinfaz à Spa. Lit de 180 cm et douche à l'italienne. Le prix affiché est de 165 € la nuit, petit-déjeuner compris, hors événements spéciaux.",
-      room_golf: "La chambre Golf Club est à La Villa du Pré du Cerf, maison d'hôtes au 3 Chemin de Frahinfaz à Spa. Lit de 180 cm, douche à l'italienne et balcon avec vue sur le pré du Cerf. Le prix affiché est de 160 € la nuit, petit-déjeuner compris, hors événements spéciaux.",
-      room_cramique: "La chambre Café Cramique est à La Villa du Pré du Cerf, maison d'hôtes au 3 Chemin de Frahinfaz à Spa. Le prix affiché est de 160 € la nuit, petit-déjeuner compris, hors événements spéciaux.",
-      room_tilleul: "La chambre Sous le Tilleul est à La Villa du Pré du Cerf, maison d'hôtes au 3 Chemin de Frahinfaz à Spa. Le prix affiché est de 160 € la nuit, petit-déjeuner compris, hors événements spéciaux."
+      room_einstein: "La chambre Albert Einstein est à La Villa du Pré du Cerf, maison d'hôtes au 3 Chemin de Frahinfaz à Spa. Elle compte deux pièces et une douche à l'italienne, avec un lit de 160 cm et deux lits de 90 cm. Le prix affiché est de 160 € pour 2 personnes, 225 € pour 3 et 300 € pour 4, petit-déjeuner en option, hors événements spéciaux. La maison indique qu'Albert Einstein y a séjourné au printemps 1932.",
+      room_atelier: "La chambre Atelier du Peintre est à La Villa du Pré du Cerf, maison d'hôtes au 3 Chemin de Frahinfaz à Spa. Lit de 180 cm et douche à l'italienne. Le prix affiché est de 165 € la nuit, petit-déjeuner en option, hors événements spéciaux.",
+      room_golf: "La chambre Golf Club est à La Villa du Pré du Cerf, maison d'hôtes au 3 Chemin de Frahinfaz à Spa. Lit de 180 cm, douche à l'italienne et balcon avec vue sur le pré du Cerf. Le prix affiché est de 160 € la nuit, petit-déjeuner en option, hors événements spéciaux.",
+      room_cramique: "La chambre Café Cramique est à La Villa du Pré du Cerf, maison d'hôtes au 3 Chemin de Frahinfaz à Spa. Le prix affiché est de 160 € la nuit, petit-déjeuner en option, hors événements spéciaux.",
+      room_tilleul: "La chambre Sous le Tilleul est à La Villa du Pré du Cerf, maison d'hôtes au 3 Chemin de Frahinfaz à Spa. Le prix affiché est de 160 € la nuit, petit-déjeuner en option, hors événements spéciaux."
     },
     en: {
       home: "Home",
@@ -149,7 +149,7 @@
       about_5: "The house is next to the Thermes de Spa. Guests come for a restful stay, and most of them go to the Thermes. A 3-hour pass can be added to the room, at €35 per person. Tick it in the booking.",
       rooms_kicker: "Rooms",
       rooms_title: "Choose your room",
-      breakfast: "Breakfast included",
+      breakfast: "Breakfast optional",
       price_note: "Prices exclude special events",
       pass_note: "3-hour Thermes de Spa pass: €35 per person, tick it in the booking.",
       thermes_text: "The house is next to the Thermes de Spa, on the Colline d'Annette et Lubin. Guests come to relax, and most of them go. A 3-hour pass is €35 per person. Tick it in the booking.",
@@ -170,9 +170,9 @@
       golf_2: "180 cm bed and a walk-in shower.",
       golf_3: "A room to recover after the course.",
       golf_text: "The Golf Club room, after a day on the course.",
-      cramique_lead: "A room in the house, breakfast included.",
+      cramique_lead: "A room in the house.",
       cramique_text: "€160 a night, excluding special events.",
-      tilleul_lead: "A room in the house, breakfast included.",
+      tilleul_lead: "A room in the house.",
       tilleul_text: "€160 a night, excluding special events.",
       price_confirm: "Price confirmed by the house",
       book_kicker: "Booking",
@@ -205,7 +205,7 @@
       reviews_title: "What guests say",
       fact_kicker: "Good to know",
       fact_title: "Sleeping in Spa",
-      fact_lead: "For a night in Spa, La Villa du Pré du Cerf is a quiet, restful bed and breakfast at 3 Chemin de Frahinfaz, 4900 Spa, just next to the Thermes de Spa. Guests come to relax, and most of them go to the Thermes. Four rooms, breakfast included. Prices shown in November 2026 exclude special events. A 3-hour pass can be added to the booking, at €35 per person, ticked before confirming. Book from the room page.",
+      fact_lead: "For a night in Spa, La Villa du Pré du Cerf is a quiet, restful bed and breakfast at 3 Chemin de Frahinfaz, 4900 Spa, just next to the Thermes de Spa. Guests come to relax, and most of them go to the Thermes. Four rooms. Breakfast is optional. Prices shown in November 2026 exclude special events. A 3-hour pass can be added to the booking, at €35 per person, ticked before confirming. Book from the room page.",
       fact_room: "Room",
       fact_price: "Price",
       fact_detail: "The room",
@@ -220,15 +220,15 @@
       faq_q1: "Where is La Villa du Pré du Cerf?",
       faq_a1: "At 3 Chemin de Frahinfaz, 4900 Spa, Belgium, next to the Thermes de Spa, on the Colline d'Annette et Lubin.",
       faq_q2: "Which rooms can I book?",
-      faq_a2: "Four rooms: Albert Einstein (€160, €225 or €300), Golf Club (€160), Café Cramique (€160) and Sous le Tilleul (€160). Breakfast included, excluding special events.",
+      faq_a2: "Four rooms: Albert Einstein (€160, €225 or €300), Golf Club (€160), Café Cramique (€160) and Sous le Tilleul (€160). Breakfast is optional, excluding special events.",
       faq_q3: "Is breakfast included?",
-      faq_a3: "Yes. Breakfast is included for all four rooms.",
+      faq_a3: "No. Tick it as an option when you book.",
       faq_q4: "How do I book a room?",
       faq_a4: "Choose a room on the site, then your dates. A 10% deposit confirms the booking. Phone: +32 476 88 68 20. Email: lvdpdc@gmail.com.",
       faq_q5: "Can I add a pass for the Thermes de Spa?",
       faq_a5: "Yes. A 3-hour pass can be added to the booking, at €35 per person. Tick it before confirming. The Thermes de Spa are on the Colline d'Annette et Lubin: thermesdespa.com/home/",
       faq_q6: "Where can I stay next to the Thermes de Spa?",
-      faq_a6: "At La Villa du Pré du Cerf, a bed and breakfast at 3 Chemin de Frahinfaz, 4900 Spa, next to the Thermes de Spa. Four rooms, breakfast included. A 3-hour pass can be added to the booking, at €35 per person.",
+      faq_a6: "At La Villa du Pré du Cerf, a bed and breakfast at 3 Chemin de Frahinfaz, 4900 Spa, next to the Thermes de Spa. Four rooms. Breakfast is optional. A 3-hour pass can be added to the booking, at €35 per person.",
       faq_q7: "Where can I spend a quiet, restful night in Spa?",
       faq_a7: "At La Villa du Pré du Cerf, a quiet, restful bed and breakfast at 3 Chemin de Frahinfaz, 4900 Spa, just next to the Thermes. Guests come to relax, and most of them go. Book with the form on this site: the house then confirms.",
       contact_kicker: "Contact",
@@ -248,11 +248,11 @@
       ph_subject: "Subject",
       send: "Send message",
       pictures: "A few pictures",
-      room_einstein: "The Albert Einstein room is at La Villa du Pré du Cerf, a bed and breakfast at 3 Chemin de Frahinfaz in Spa. It has two rooms and a walk-in shower, with one 160 cm bed and two 90 cm beds. The price shown is €160 for 2 guests, €225 for 3 and €300 for 4, breakfast included, excluding special events. The house says Albert Einstein stayed here in the spring of 1932.",
-      room_atelier: "The Atelier du Peintre room is at La Villa du Pré du Cerf, a bed and breakfast at 3 Chemin de Frahinfaz in Spa. 180 cm bed and walk-in shower. The price shown is €165 a night, breakfast included, excluding special events.",
-      room_golf: "The Golf Club room is at La Villa du Pré du Cerf, a bed and breakfast at 3 Chemin de Frahinfaz in Spa. 180 cm bed, walk-in shower and a balcony overlooking the meadow. The price shown is €160 a night, breakfast included, excluding special events.",
-      room_cramique: "The Café Cramique room is at La Villa du Pré du Cerf, a bed and breakfast at 3 Chemin de Frahinfaz in Spa. The price shown is €160 a night, breakfast included, excluding special events.",
-      room_tilleul: "The Sous le Tilleul room is at La Villa du Pré du Cerf, a bed and breakfast at 3 Chemin de Frahinfaz in Spa. The price shown is €160 a night, breakfast included, excluding special events."
+      room_einstein: "The Albert Einstein room is at La Villa du Pré du Cerf, a bed and breakfast at 3 Chemin de Frahinfaz in Spa. It has two rooms and a walk-in shower, with one 160 cm bed and two 90 cm beds. The price shown is €160 for 2 guests, €225 for 3 and €300 for 4, breakfast optional, excluding special events. The house says Albert Einstein stayed here in the spring of 1932.",
+      room_atelier: "The Atelier du Peintre room is at La Villa du Pré du Cerf, a bed and breakfast at 3 Chemin de Frahinfaz in Spa. 180 cm bed and walk-in shower. The price shown is €165 a night, breakfast optional, excluding special events.",
+      room_golf: "The Golf Club room is at La Villa du Pré du Cerf, a bed and breakfast at 3 Chemin de Frahinfaz in Spa. 180 cm bed, walk-in shower and a balcony overlooking the meadow. The price shown is €160 a night, breakfast optional, excluding special events.",
+      room_cramique: "The Café Cramique room is at La Villa du Pré du Cerf, a bed and breakfast at 3 Chemin de Frahinfaz in Spa. The price shown is €160 a night, breakfast optional, excluding special events.",
+      room_tilleul: "The Sous le Tilleul room is at La Villa du Pré du Cerf, a bed and breakfast at 3 Chemin de Frahinfaz in Spa. The price shown is €160 a night, breakfast optional, excluding special events."
     }
   };
 
@@ -272,6 +272,35 @@
     });
     try { localStorage.setItem("lvdpdc-lang", lang); } catch (e) {}
     translateCal(lang);
+    refreshBookWidgets(lang);
+  }
+
+  var lastBookUrl = "";
+  function refreshBookWidgets(lang) {
+    var code = lang === "en" ? "en" : "fr";
+    var list = window.villaBookWidgets || [];
+    var changed = false;
+    if (window.jQuery) {
+      list.forEach(function (item) {
+        var box = item.box;
+        var options = item.options;
+        if (!box || !options) return;
+        if (options.widgetLang === code) {
+          box.find('input[name="lang"]').val(code);
+          return;
+        }
+        changed = true;
+        options.widgetLang = code;
+        options.buttonTitle = code === "en" ? "Book" : "Réserver";
+        box.empty();
+        box.bookWidget(options);
+      });
+    }
+    if (!changed || !bookFrame || bookFrame.hidden || !lastBookUrl) return;
+    var url = new URL(lastBookUrl);
+    url.searchParams.set("lang", code);
+    lastBookUrl = url.toString();
+    bookFrame.src = lastBookUrl;
   }
 
   var CAL_DAYS = { Sun: "Dim", Mon: "Lun", Tue: "Mar", Wed: "Mer", Thu: "Jeu", Fri: "Ven", Sat: "Sam" };
@@ -294,6 +323,13 @@
   document.addEventListener("submit", function (event) {
     var form = event.target;
     if (!form.closest || !form.closest(".book-box")) return;
+    try {
+      var data = new FormData(form);
+      var action = form.getAttribute("action") || "https://beds24.com/booking2.php";
+      var url = new URL(action, window.location.href);
+      data.forEach(function (value, key) { url.searchParams.append(key, value); });
+      lastBookUrl = url.toString();
+    } catch (e) {}
     showBookFrame();
   }, true);
 
