@@ -108,3 +108,40 @@ input.button:hover,
   opacity: 0.6;
   text-align: right;
 }
+
+#pleasewaitimg,
+.book_pleasewait,
+.b24-features,
+.b24-featurewell,
+.b24-offer-cal,
+.b24-room-module,
+.b24-prop-module,
+.b24-owner-module {
+  display: none !important;
+}
+
+.panel-body.b24panel {
+  background: #f6f1e7 !important;
+  color: #1a1814 !important;
+}
+
+.b24-offer-pic img[src=""] {
+  display: none !important;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+  background: #ffffff !important;
+  color: #1a1814 !important;
+  border: 1px solid rgba(205, 164, 94, 0.45) !important;
+  border-radius: 0 !important;
+}
+
+.book_roomprice,
+.book_roomnametext,
+.at_roomnametext {
+  font-family: Georgia, "Palatino Linotype", serif !important;
+}

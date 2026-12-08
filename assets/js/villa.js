@@ -26,7 +26,6 @@
       price_note: "Prix hors événements spéciaux ou professionnels",
       pass_note: "Pass Thermes de 3 h : 100 € par personne, en option. La maison confirme.",
       thermes_text: "La villa est à côté des Thermes de Spa, sur la colline d'Annette et Lubin. Les hôtes viennent pour se détendre, et la plupart en profitent pour y aller. Pass de 3 heures : 100 € par personne. La maison confirme.",
-      see: "Voir les disponibilités",
       avail_kicker: "Disponibilités",
       einstein_lead: "Un hommage inspirant à l'esprit révolutionnaire.",
       einstein_1: "Décor élégant avec des références à ses découvertes.",
@@ -50,7 +49,10 @@
       tilleul_text: "160 € la nuit, hors événements spéciaux.",
       price_confirm: "Prix confirmé par la maison",
       book_kicker: "Réservation",
-      book_lead: "Indiquez vos dates. La maison confirme ensuite.",
+      book_lead: "Choisissez d'abord une chambre, juste au-dessus. Chaque page montre ensuite ses dates et son prix.",
+      book_room_lead: "Vous réservez cette chambre. Choisissez vos dates : un acompte de 10 % confirme.",
+      book_this: "Réserver cette chambre",
+      see: "Voir les disponibilités",
       label_name: "Nom",
       label_email: "Email",
       label_phone: "Téléphone",
@@ -94,7 +96,7 @@
       faq_q3: "Le petit-déjeuner est-il compris ?",
       faq_a3: "Oui. Le petit-déjeuner est compris pour les quatre chambres.",
       faq_q4: "Comment réserver une chambre ?",
-      faq_a4: "Par le formulaire du site. La maison confirme ensuite. Téléphone : +32 476 88 68 20. Email : lvdpdc@gmail.com.",
+      faq_a4: "Choisissez une chambre sur le site, puis vos dates. Un acompte de 10 % confirme la réservation. Téléphone : +32 476 88 68 20. Email : lvdpdc@gmail.com.",
       faq_q5: "Peut-on ajouter un pass pour les Thermes de Spa ?",
       faq_a5: "Oui. Un pass de 3 heures s'ajoute à la réservation, à 100 € par personne. La maison confirme. Les Thermes de Spa sont sur la colline d'Annette et Lubin : thermesdespa.com/home/",
       faq_q6: "Où dormir à côté des Thermes de Spa ?",
@@ -150,7 +152,6 @@
       price_note: "Prices exclude special events",
       pass_note: "3-hour Thermes de Spa pass: €100 per person, optional. The house confirms.",
       thermes_text: "The house is next to the Thermes de Spa, on the Colline d'Annette et Lubin. Guests come to relax, and most of them go. A 3-hour pass is €100 per person. The house confirms.",
-      see: "See availability",
       avail_kicker: "Availability",
       einstein_lead: "An inspiring tribute to a revolutionary mind.",
       einstein_1: "Decor with references to his discoveries.",
@@ -174,7 +175,10 @@
       tilleul_text: "€160 a night, excluding special events.",
       price_confirm: "Price confirmed by the house",
       book_kicker: "Booking",
-      book_lead: "Send your dates. The house then confirms.",
+      book_lead: "Choose a room first, just above. Each page then shows its dates and price.",
+      book_room_lead: "You are booking this room. Choose your dates: a 10% deposit confirms it.",
+      book_this: "Book this room",
+      see: "See availability",
       label_name: "Name",
       label_email: "Email",
       label_phone: "Phone",
@@ -218,7 +222,7 @@
       faq_q3: "Is breakfast included?",
       faq_a3: "Yes. Breakfast is included for all four rooms.",
       faq_q4: "How do I book a room?",
-      faq_a4: "With the form on this site. The house then confirms. Phone: +32 476 88 68 20. Email: lvdpdc@gmail.com.",
+      faq_a4: "Choose a room on the site, then your dates. A 10% deposit confirms the booking. Phone: +32 476 88 68 20. Email: lvdpdc@gmail.com.",
       faq_q5: "Can I add a pass for the Thermes de Spa?",
       faq_a5: "Yes. A 3-hour pass can be added to the booking, at €100 per person. The house confirms. The Thermes de Spa are on the Colline d'Annette et Lubin: thermesdespa.com/home/",
       faq_q6: "Where can I stay next to the Thermes de Spa?",
@@ -270,6 +274,26 @@
 
   var CAL_DAYS = { Sun: "Dim", Mon: "Lun", Tue: "Mar", Wed: "Mer", Thu: "Jeu", Fri: "Ven", Sat: "Sam" };
   var CAL_MONTHS = { Jan: "janv.", Feb: "févr.", Mar: "mars", Apr: "avr.", May: "mai", Jun: "juin", Jul: "juil.", Aug: "août", Sep: "sept.", Oct: "oct.", Nov: "nov.", Dec: "déc." };
+
+  var bookFrame = document.querySelector("iframe[name='villa-book']");
+  function showBookFrame() {
+    if (!bookFrame) return;
+    bookFrame.hidden = false;
+    bookFrame.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+  if (bookFrame) {
+    bookFrame.addEventListener("load", function () {
+      var address = "";
+      try { address = bookFrame.contentWindow.location.href; } catch (e) { address = "beds24"; }
+      if (!address || address === "about:blank") return;
+      showBookFrame();
+    });
+  }
+  document.addEventListener("submit", function (event) {
+    var form = event.target;
+    if (!form.closest || !form.closest(".book-box")) return;
+    showBookFrame();
+  }, true);
 
   function translateCal(lang) {
     document.querySelectorAll(".beds24availcal td, .beds24availcal option").forEach(function (el) {

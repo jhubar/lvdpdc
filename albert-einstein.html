@@ -52,7 +52,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
-  <link href="assets/css/villa.css?v=20261117g" rel="stylesheet">
+  <link href="assets/css/villa.css?v=20261201b" rel="stylesheet">
 </head>
 <body>
   <div class="topbar">
@@ -108,7 +108,7 @@
         <div class="book-intro reveal">
           <p class="kicker" data-i18n="book_kicker">Réservation</p>
           <h2 class="headline" data-i18n="book">Réserver une chambre</h2>
-          <p data-i18n="book_lead">Indiquez vos dates. La maison confirme ensuite.</p>
+          <p data-i18n="book_room_lead">Vous réservez cette chambre. Choisissez vos dates : un acompte de 10 % confirme.</p>
           <p data-i18n="pass_note">Pass Thermes de 3 h : 100 € par personne, en option. La maison confirme.</p>
           <p class="book-phone"><a href="tel:+32479997321">+32 479 99 73 21</a></p>
         </div>
@@ -119,10 +119,9 @@
             <input type="hidden" name="fdate" value="">
           </form>
           <script src="https://beds24.com/availcal/cal.jsp?roomid=758046"></script>
+          <div class="book-box" id="bookWidget-183059-368230-758046-1794944803"></div>
         </div>
-        <div class="book-embed reveal">
-          <iframe title="Réserver une chambre à La Villa du Pré du Cerf" src="https://beds24.com/booking2.php?propid=368230&amp;referer=iframe" width="800" height="720" style="width:100%;border:0;background:#1a1814;"><p><a href="https://beds24.com/booking2.php?propid=368230&amp;referer=iframe">Réserver</a></p></iframe>
-        </div>
+        <iframe name="villa-book" class="book-frame" title="Réserver Albert Einstein" hidden></iframe>
       </section>
     </div>
   </main>
@@ -132,6 +131,46 @@
   </footer>
   <button class="to-top" type="button" hidden aria-label="Haut de page">↑</button>
   <dialog id="lightbox"><button type="button" data-close aria-label="Fermer">×</button><img alt=""></dialog>
-  <script src="assets/js/villa.js?v=20261117g"></script>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://media.xmlcal.com/widget/1.01/js/bookWidget.min.js"></script>
+  <script>
+  jQuery(function () {
+    jQuery("#bookWidget-183059-368230-758046-1794944803").bookWidget({
+      roomid: 758046,
+      availableColor: "#0c0b09",
+      availableBackgroundColor: "#cda45e",
+      backgroundColor: "#1a1814",
+      borderColor: "#cda45e",
+      boxShadow: false,
+      buttonBackgroundColor: "#cda45e",
+      buttonColor: "#0c0b09",
+      buttonTitle: "Réserver",
+      color: "#ffffff",
+      dateFormat: "dd.mm.yy",
+      dateSelection: 1,
+      defaultNightsAdvance: 2,
+      defaultNumAdult: 2,
+      defaultNumNight: 2,
+      formAction: "https://beds24.com/booking2.php",
+      formTarget: "villa-book",
+      fontSize: "14px",
+      maxAdult: 4,
+      maxChild: 2,
+      pastBackgroundColor: "#1a1814",
+      pastColor: "#6a6966",
+      peopleSelection: 2,
+      requestColor: "#0c0b09",
+      requestBackgroundColor: "#cda45e",
+      showLabels: true,
+      unavailableColor: "#6a6966",
+      unavailableBackgroundColor: "#1a1814",
+      weekFirstDay: 1,
+      widgetLang: "fr",
+      widgetType: "BookingBox",
+      width: "800px"
+    });
+  });
+  </script>
+  <script src="assets/js/villa.js?v=20261201d"></script>
 </body>
 </html>

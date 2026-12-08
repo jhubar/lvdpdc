@@ -306,13 +306,16 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
   text-align: right !important;
 }
 
-.book-embed iframe {
+.book-frame {
   display: block;
   width: 100%;
-  height: 720px;
-  border: 0;
+  height: 1680px;
+  margin-top: 28px;
+  border: 1px solid rgba(205, 164, 94, 0.22);
   background: #1a1814;
+  scroll-margin-top: calc(var(--topbar) + var(--header) + 16px);
 }
+.book-frame[hidden] { display: none; }
 main .book { margin-top: 56px; }
 .book .headline { margin-bottom: 12px; }
 .book-intro p { max-width: 38em; }
@@ -684,22 +687,28 @@ dialog button {
 /* Agenda Beds24 dessiné dans la page. Les couleurs en ligne sont écrasées ici. */
 .beds24availcal,
 .beds24availcal table,
-.book-widget,
-.book-widget .ui-datepicker {
+.book-widget .ui-datepicker,
+.ui-datepicker {
   background: #1a1814 !important;
   color: #ffffff !important;
   border: 1px solid rgba(205, 164, 94, 0.22) !important;
   border-collapse: collapse !important;
   font-family: "Open Sans", Arial, sans-serif !important;
-  width: 100% !important;
+  width: auto !important;
   max-width: 340px !important;
+}
+
+.beds24availcal,
+.beds24availcal table {
+  width: 100% !important;
 }
 
 .beds24availcal a,
 .beds24availcal td,
-.book-widget,
 .book-widget .ui-datepicker,
-.book-widget .ui-datepicker-title {
+.book-widget .ui-datepicker-title,
+.ui-datepicker,
+.ui-datepicker .ui-datepicker-title {
   color: #ffffff !important;
   font-family: "Open Sans", Arial, sans-serif !important;
 }
@@ -732,10 +741,7 @@ dialog button {
 }
 
 .beds24availcal select,
-.beds24availcal input:not([type="hidden"]),
-.book-widget input,
-.book-widget select,
-.book-widget button {
+.beds24availcal input:not([type="hidden"]) {
   width: auto !important;
   display: inline-block !important;
   background: #0c0b09 !important;
@@ -747,8 +753,7 @@ dialog button {
   font-family: "Open Sans", Arial, sans-serif !important;
 }
 
-.beds24availcal input[type="button"],
-.book-widget button {
+.beds24availcal input[type="button"] {
   width: 42px !important;
   margin: 0 8px;
   padding: 8px 0 !important;
@@ -756,6 +761,54 @@ dialog button {
   color: #0c0b09 !important;
   border: 0 !important;
   cursor: pointer;
+}
+
+.book-box { margin: 28px 0 8px; max-width: 420px; }
+.book-widget,
+.book-widget .book-container,
+.book-widget .book-widget-bg {
+  width: 100% !important;
+  max-width: 420px !important;
+  background: #1a1814 !important;
+  color: #ffffff !important;
+  font-family: "Open Sans", Arial, sans-serif !important;
+}
+.book-widget {
+  border: 1px solid rgba(205, 164, 94, 0.22) !important;
+  padding: 18px 16px 8px;
+}
+.book-widget .book-form-group { position: relative; }
+.book-widget input:not([type="hidden"]),
+.book-widget select {
+  width: 100% !important;
+  max-width: none !important;
+  display: block !important;
+  background: #0c0b09 !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(205, 164, 94, 0.35) !important;
+  border-radius: 0 !important;
+  padding: 10px 36px 10px 12px !important;
+  font-family: "Open Sans", Arial, sans-serif !important;
+}
+.book-widget .icon-book-calendar {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  color: #cda45e;
+  pointer-events: none;
+}
+.book-widget button,
+.book-widget input[type="submit"] {
+  width: 100% !important;
+  margin: 4px 0 8px;
+  padding: 12px 28px !important;
+  background: #cda45e !important;
+  color: #0c0b09 !important;
+  border: 0 !important;
+  cursor: pointer;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-size: 13px !important;
 }
 
 .beds24availcal select {
