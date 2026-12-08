@@ -116,32 +116,231 @@ input.button:hover,
 .b24-offer-cal,
 .b24-room-module,
 .b24-prop-module,
-.b24-owner-module {
+.b24-owner-module,
+#b24scroller-fullcontainer,
+#b24scroller,
+.b24fullcontainer-selector {
   display: none !important;
 }
 
-.panel-body.b24panel {
-  background: #f6f1e7 !important;
-  color: #1a1814 !important;
+.panel,
+.b24panel,
+.b24panel-room,
+.panel-body.b24panel,
+.panel-heading {
+  background: transparent !important;
+  background-color: transparent !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+.at_roomofferprice,
+.bookingpageamount,
+.bookingpagecurrency,
+.b24-offer-select {
+  color: #ffffff !important;
 }
 
 .b24-offer-pic img[src=""] {
   display: none !important;
 }
 
+.b24-offer-pic:not(:has(img[src]:not([src=""]))),
+.b24-offer-summary:not(:has(.at_offersummary > *)) {
+  display: none !important;
+}
+
+.b24-offer-pic:not(:has(img[src]:not([src=""]))) ~ .b24-offer-summary:not(:has(.at_offersummary > *)) ~ .b24-offer-select {
+  width: 100% !important;
+  float: none !important;
+}
+
+.b24-offer-select [id^="roomprice-"]:not(.hidden) {
+  display: flex !important;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.b24-offer-select .at_roomofferprice {
+  font-size: 22px !important;
+  margin: 0 !important;
+}
+
+.b24-offer-select .b24-roombuttondiv {
+  width: auto !important;
+  margin: 0 !important;
+}
+
+.b24-offer-select input.button,
+.b24-offer-select .at_bookingbut {
+  width: auto !important;
+  min-width: 180px;
+  margin: 0 !important;
+}
+
+input[type="checkbox"] {
+  accent-color: #cda45e;
+  width: 18px !important;
+  height: 18px !important;
+  margin: 4px 0 0 !important;
+  cursor: pointer;
+}
+
 input[type="text"],
 input[type="email"],
 input[type="tel"],
 select,
-textarea {
-  background: #ffffff !important;
-  color: #1a1814 !important;
-  border: 1px solid rgba(205, 164, 94, 0.45) !important;
+textarea,
+.form-control {
+  background: #0c0b09 !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(205, 164, 94, 0.4) !important;
   border-radius: 0 !important;
+  box-shadow: none !important;
+  height: auto !important;
+  padding: 10px 12px !important;
+}
+
+select option {
+  background: #0c0b09;
+  color: #ffffff;
+}
+
+.questionrow {
+  margin-bottom: 10px !important;
+  color: rgba(255, 255, 255, 0.82) !important;
+}
+
+.questionrow-guestmobile,
+.questionrow-guestaddress,
+.questionrow-guestcity,
+.questionrow-guestpostcode {
+  display: none !important;
 }
 
 .book_roomprice,
 .book_roomnametext,
 .at_roomnametext {
   font-family: Georgia, "Palatino Linotype", serif !important;
+}
+
+.ssi_propname,
+.book_bookingbackright {
+  display: none !important;
+}
+
+.b24-upsell-title {
+  color: #d9ba85 !important;
+  font-family: Georgia, "Palatino Linotype", serif !important;
+  font-size: 22px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.01em;
+  line-height: 1.25;
+}
+
+.at_extratext,
+.b24-optionalbookingupsells .panel-heading {
+  display: none !important;
+}
+
+.b24-upsell-text {
+  clear: both;
+  display: block !important;
+  margin-top: 6px;
+  max-width: 34em;
+  color: rgba(255, 255, 255, 0.68) !important;
+  font-family: "Open Sans", Arial, sans-serif !important;
+  font-size: 14px !important;
+  font-weight: 400 !important;
+  line-height: 1.45;
+}
+
+.b24-upsell-select:has(#optextraroom2) + .b24-upsell-title + .b24-upsell-text::before {
+  content: "Cochez pour l'ajouter à chaque personne, chaque matin. Laissez vide si vous n'en voulez pas.";
+}
+
+.b24-upsell-select:has(#optextra1) + .b24-upsell-title + .b24-upsell-text::before {
+  content: "Indiquez le nombre de pass de 3 heures. 35 € chacun. Laissez 0 si vous n'en voulez pas.";
+}
+
+#optextra1 option:nth-child(n+6) {
+  display: none;
+}
+
+.b24-upsell-price,
+.calcextrapdesc {
+  color: rgba(255, 255, 255, 0.62) !important;
+  font-family: "Open Sans", Arial, sans-serif !important;
+  font-size: 13px !important;
+  font-weight: 400 !important;
+}
+
+.bp2enquire #selectorstripinfo,
+.bp2enquire .ssi_makeabooking {
+  background: transparent !important;
+  border: 0 !important;
+  color: #d9ba85 !important;
+  font-family: Georgia, "Palatino Linotype", serif !important;
+  font-size: 28px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.01em;
+  padding: 8px 0 8px !important;
+  text-align: left !important;
+}
+
+.bp2enquire .bookingtable,
+.bp2enquire .bookingtable tbody,
+.bp2enquire .bookingtable tr,
+.bp2enquire .bookingtable td {
+  display: block !important;
+  width: 100% !important;
+  border: 0 !important;
+  background: transparent !important;
+  padding: 0 !important;
+  color: rgba(255, 255, 255, 0.72) !important;
+}
+
+.bp2enquire .bookingtable td:first-child {
+  margin: 16px 0 6px;
+  font-size: 14px !important;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.bp2enquire .booktextinput,
+.bp2enquire .booktextareainput {
+  width: 100% !important;
+  min-height: 46px;
+}
+
+.bp2enquire .booktextareainput {
+  min-height: 120px;
+}
+
+.bp2enquire .bookingtable img {
+  display: block;
+  margin-top: 4px;
+  border: 1px solid rgba(205, 164, 94, 0.4);
+}
+
+.bp2enquire .book_confirmbookingbut {
+  width: 100% !important;
+  margin-top: 18px !important;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.book_bookingback .fakebutton {
+  background: transparent !important;
+  color: #d9ba85 !important;
+  width: auto !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 8px 0 !important;
+  font-size: 14px !important;
+  font-weight: 400 !important;
+  letter-spacing: 0.02em !important;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }

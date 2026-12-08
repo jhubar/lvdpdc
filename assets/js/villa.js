@@ -307,22 +307,27 @@
   var CAL_MONTHS = { Jan: "janv.", Feb: "févr.", Mar: "mars", Apr: "avr.", May: "mai", Jun: "juin", Jul: "juil.", Aug: "août", Sep: "sept.", Oct: "oct.", Nov: "nov.", Dec: "déc." };
 
   var bookFrame = document.querySelector("iframe[name='villa-book']");
-  function showBookFrame() {
+  var bookFrameLoads = 0;
+  function showBookFrame(checkout) {
     if (!bookFrame) return;
+    bookFrame.classList.toggle("is-checkout", !!checkout);
     bookFrame.hidden = false;
-    bookFrame.scrollIntoView({ behavior: "smooth", block: "start" });
+    bookFrame.scrollIntoView({ behavior: "smooth", block: "nearest" });
   }
   if (bookFrame) {
     bookFrame.addEventListener("load", function () {
       var address = "";
       try { address = bookFrame.contentWindow.location.href; } catch (e) { address = "beds24"; }
       if (!address || address === "about:blank") return;
-      showBookFrame();
+      bookFrameLoads += 1;
+      showBookFrame(bookFrame.classList.contains("is-checkout") || bookFrameLoads > 1);
     });
   }
   document.addEventListener("submit", function (event) {
     var form = event.target;
-    if (!form.closest || !form.closest(".book-box")) return;
+    if (!form.closest || (!form.closest(".book-box") && !form.classList.contains("avail-cal"))) return;
+    bookFrameLoads = 0;
+    if (bookFrame) bookFrame.classList.toggle("is-checkout", !form.classList.contains("avail-cal"));
     try {
       var data = new FormData(form);
       var action = form.getAttribute("action") || "https://beds24.com/booking2.php";
@@ -330,7 +335,7 @@
       data.forEach(function (value, key) { url.searchParams.append(key, value); });
       lastBookUrl = url.toString();
     } catch (e) {}
-    showBookFrame();
+    showBookFrame(form.classList.contains("avail-cal") ? false : true);
   }, true);
 
   function translateCal(lang) {

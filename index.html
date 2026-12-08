@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
-  <link href="assets/css/villa.css?v=20261208b" rel="stylesheet">
+  <link href="assets/css/villa.css?v=20261208q" rel="stylesheet">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -61,7 +61,7 @@
           "price": "100",
           "priceCurrency": "EUR",
           "description": "En option, par personne, ajouté à la réservation de la chambre. La maison confirme.",
-          "url": "https://lavilladupreducerf.be/#book-a-table"
+          "url": "https://lavilladupreducerf.be/#events"
         },
         "telephone": "+32476886820",
         "email": "lvdpdc@gmail.com",
@@ -321,23 +321,7 @@
         </div>
       </div>
     </section>
-    <section class="section" id="book-a-table">
-      <div class="wrap book">
-        <div class="book-intro reveal">
-          <p class="kicker" data-i18n="book_kicker">Réservation</p>
-          <h2 class="headline" data-i18n="book">Réserver une chambre</h2>
-          <p data-i18n="book_lead">Choisissez d'abord une chambre, juste au-dessus. Chaque page montre ensuite ses dates et son prix.</p>
-          <ul class="checks">
-            <li data-i18n="breakfast">Petit-déjeuner en option</li>
-            <li data-i18n="price_note">Prix hors événements spéciaux ou professionnels</li>
-            <li data-i18n="pass_note">Pass Thermes de 3 h : 35 € par personne, à cocher dans la réservation.</li>
-          </ul>
-          <p class="book-phone"><a href="tel:+32476886820">+32 476 88 68 20</a></p>
-        </div>
-        <p class="book-next"><a class="btn btn-solid" href="#events" data-i18n="our_rooms">Nos chambres</a></p>
-      </div>
-    </section>
-    <section class="section section-alt" id="restaurant">
+    <section class="section" id="restaurant">
       <div class="wrap">
         <p class="kicker reveal" data-i18n="places_kicker">Restaurants</p>
         <h2 class="headline reveal" data-i18n="places_title">Nos bonnes adresses</h2>
@@ -401,7 +385,7 @@
         </div>
       </div>
     </section>
-    <section class="section" id="loisir">
+    <section class="section section-alt" id="loisir">
       <div class="wrap">
         <p class="kicker reveal" data-i18n="walks_kicker">Loisirs et détente</p>
         <h2 class="headline reveal" data-i18n="walks_title">Balade</h2>
@@ -433,7 +417,7 @@
         </div>
       </div>
     </section>
-    <section class="section section-alt" id="bien_etre">
+    <section class="section" id="bien_etre">
       <div class="wrap">
         <p class="kicker reveal" data-i18n="walks_kicker">Loisirs et détente</p>
         <h2 class="headline reveal" data-i18n="activities_title">Activité</h2>
@@ -493,7 +477,7 @@
         </div>
       </div>
     </section>
-    <section id="gallery">
+    <section class="section-alt" id="gallery">
       <div class="wrap section">
         <p class="kicker reveal" data-i18n="gallery_kicker">Galerie</p>
         <h2 class="headline reveal" data-i18n="gallery_title">Quelques photos</h2>
@@ -649,53 +633,27 @@
         </div>
       </div>
     </section>
-    <iframe class="map" title="Carte de La Villa du Pré du Cerf" src="https://www.google.com/maps?q=La+Villa+du+Pr%C3%A9+du+Cerf,+3+Chemin+de+Frahinfaz,+4900+Spa&output=embed"></iframe>
     <section class="section" id="contact">
-      <div class="wrap contact-grid">
-        <div class="reveal">
-          <p class="kicker" data-i18n="contact_kicker">Contact</p>
-          <h2 class="headline" data-i18n="contact_title">Contactez-nous</h2>
-          <div class="contact-list">
-            <div>
-              <h3 data-i18n="label_address">Adresse</h3>
-              <p>3 Chemin de Frahinfaz, 4900 Spa, Belgique</p>
-            </div>
-            <div>
-              <h3 data-i18n="stay_label">Séjour</h3>
-              <p data-i18n="stay_text">Maison d'hôtes, sur réservation</p>
-            </div>
-            <div>
-              <h3 data-i18n="label_email">Email</h3>
-              <p><a href="mailto:lvdpdc@gmail.com">lvdpdc@gmail.com</a></p>
-            </div>
-            <div>
-              <h3 data-i18n="label_phone">Téléphone</h3>
-              <p><a href="tel:+32476886820">+32 476 88 68 20</a></p>
-            </div>
+      <div class="wrap">
+        <p class="kicker reveal" data-i18n="contact_kicker">Contact</p>
+        <h2 class="headline reveal" data-i18n="contact_title">Contactez-nous</h2>
+        <div class="contact-facts reveal">
+          <div>
+            <h3 data-i18n="label_address">Adresse</h3>
+            <p>3 Chemin de Frahinfaz<br>4900 Spa, Belgique</p>
+          </div>
+          <div>
+            <h3 data-i18n="label_email">Email</h3>
+            <p><a href="mailto:lvdpdc@gmail.com">lvdpdc@gmail.com</a></p>
+          </div>
+          <div>
+            <h3 data-i18n="label_phone">Téléphone</h3>
+            <p class="contact-phone"><a href="tel:+32476886820">+32 476 88 68 20</a></p>
           </div>
         </div>
-        <form class="book-card reveal" action="https://formspree.io/f/xqkojnqe" method="post">
-          <div class="book-fields">
-            <div class="field">
-              <label for="contact-name" data-i18n="label_name">Nom</label>
-              <input id="contact-name" name="name" required autocomplete="name" data-i18n-placeholder="ph_name" placeholder="Votre nom">
-            </div>
-            <div class="field">
-              <label for="contact-email" data-i18n="label_email">Email</label>
-              <input id="contact-email" name="email" type="email" required autocomplete="email" data-i18n-placeholder="ph_email" placeholder="Votre mail">
-            </div>
-          </div>
-          <div class="field">
-            <label for="contact-subject" data-i18n="label_subject">Sujet</label>
-            <input id="contact-subject" name="subject" data-i18n-placeholder="ph_subject" placeholder="Sujet">
-          </div>
-          <div class="field">
-            <label for="contact-message" data-i18n="label_message">Message</label>
-            <textarea id="contact-message" name="message" required data-i18n-placeholder="ph_message" placeholder="Message"></textarea>
-          </div>
-          <button class="btn btn-solid" type="submit" data-i18n="send">Envoyer le message</button>
-        </form>
+        <iframe class="enquire-frame reveal" title="Formulaire de contact" scrolling="no" src="https://beds24.com/booking2.php?page=enquire&amp;hideback=yes&amp;propid=368230&amp;lang=fr"></iframe>
       </div>
+      <iframe class="map" title="Carte de La Villa du Pré du Cerf" src="https://www.google.com/maps?q=La+Villa+du+Pr%C3%A9+du+Cerf,+3+Chemin+de+Frahinfaz,+4900+Spa&output=embed"></iframe>
     </section>
   </main>
 
