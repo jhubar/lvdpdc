@@ -239,6 +239,51 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .checks li { display: flex; gap: 10px; margin: 0 0 8px; }
 .checks li::before { content: "✓"; color: var(--gold); }
 
+.room-showcase {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+}
+.room-card {
+  display: flex;
+  flex-direction: column;
+  background: #0c0b09;
+  border: 1px solid rgba(205, 164, 94, 0.28);
+}
+.room-card-photo { display: block; overflow: hidden; }
+.room-card-photo img {
+  width: 100%;
+  height: 460px;
+  object-fit: cover;
+  transition: transform 0.45s ease;
+}
+.room-card:hover .room-card-photo img { transform: scale(1.04); }
+.room-card-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 22px 24px 26px;
+}
+.room-card h3 { font-size: 32px; margin-bottom: 6px; }
+.room-card .price { margin: 0 0 4px; }
+.room-card-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin-top: auto;
+  padding-top: 18px;
+}
+.room-card .btn { align-self: center; }
+.room-more {
+  color: var(--gold-soft);
+  font-size: 15px;
+  letter-spacing: 0.02em;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.room-more:hover { color: #fff; }
+
 .slider { position: relative; }
 .slider-viewport { overflow: hidden; }
 .slider-track { display: flex; transition: transform 0.45s ease; }
@@ -664,7 +709,7 @@ dialog button {
   .header.is-stuck .nav { top: var(--header); }
   .book-link { display: none; }
   .nav .book-link { display: inline-flex; margin-top: 8px; }
-  .hero-grid, .about-grid, .room-slide, .contact-grid, .cards, .team, .form-grid, .facts, .book, .book-fields, .room-picks, .book-intro {
+  .hero-grid, .about-grid, .room-slide, .room-showcase, .contact-grid, .cards, .team, .form-grid, .facts, .book, .book-fields, .room-picks, .book-intro {
     grid-template-columns: 1fr;
   }
   .book-intro > :not(.checks):not(.book-phone),
@@ -681,6 +726,8 @@ dialog button {
   .gallery { grid-template-columns: 1fr 1fr; }
   .gallery button { height: 140px; }
   .about-photo img, .room-slide img, .member img { height: 260px; }
+  .room-card-photo img { height: 280px; }
+  .room-card h3 { font-size: 28px; }
   .play { margin-top: 30px; }
 }
 
